@@ -1,7 +1,7 @@
-# Machine Learning Foundations – IIT Madras BS
+# System Commands – IIT Madras BS
 
-Daily lecture notes and summaries for
-Machine Learning Foundations course
+Daily lecture notes, summaries, BPT, etc for
+System Commands course
 (IITM BS in Data Science & Programming).
 
 ## Structure
